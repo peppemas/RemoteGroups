@@ -20,7 +20,7 @@ RemoteGroups requires IntelliJ IDEA 2026.3 (build 263) or later. It was tested o
 2. Click **+**, add the URL below, and save the settings.
 
    ```text
-   https://raw.githubusercontent.com/peppemas/RemoteGroups/main/updatePlugins.xml
+   https://raw.githubusercontent.com/peppemas/RemoteGroups/refs/heads/main/updatePlugins.xml
    ```
 
 3. In the **Marketplace** tab, search for **RemoteGroups** and click **Install**. Restart the IDE if prompted.
