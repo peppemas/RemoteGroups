@@ -1,0 +1,14 @@
+/.gradle/
+/.idea/
+/.intellijPlatform/
+/build/
+/.agents/
+/.codex/
+/.aws/
+*.iml
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
