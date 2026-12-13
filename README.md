@@ -14,7 +14,22 @@ Open projects and use their context menus as usual. The groups update when Intel
 
 RemoteGroups requires IntelliJ IDEA 2026.3 (build 263) or later. It was tested on IntelliJ IDEA 2026.3.1.
 
-1. Get the `RemoteGroups-1.0.2.zip` distribution or build it from source.
+### Install and update from GitHub
+
+1. In IntelliJ IDEA, open **Settings → Plugins**, click the gear icon, and select **Manage Plugin Repositories**.
+2. Click **+**, add the URL below, and save the settings.
+
+   ```text
+   https://raw.githubusercontent.com/peppemas/RemoteGroups/main/updatePlugins.xml
+   ```
+
+3. In the **Marketplace** tab, search for **RemoteGroups** and click **Install**. Restart the IDE if prompted.
+
+IntelliJ checks this repository for new versions. When publishing a release, update [`updatePlugins.xml`](updatePlugins.xml) with the plugin version and the URL of the ZIP attached to that release.
+
+### Install from disk
+
+1. Download the `RemoteGroups-*.zip` plugin asset from [GitHub Releases](https://github.com/peppemas/RemoteGroups/releases/latest) or build it from source.
 2. In IntelliJ IDEA, open **Settings → Plugins**, click the gear icon, and select **Install Plugin from Disk**.
 3. Select the ZIP, restart IntelliJ IDEA, and open **Projects and Files** in IntelliJ IDEA Home.
 
